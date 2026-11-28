@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-11-28T00:27:09+00:00",
+ "generatedAt": "2026-11-28T22:43:59+00:00",
  "source": "Curated list and Gemini suggestions checked against Wikidata (CC0). Images from Wikimedia Commons, see each image page for its license.",
  "countries": [
   {
@@ -8545,7 +8545,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:Sarsoon_Ka_Saag_Cooked.JPG"
    },
    "wiki": {
-    "en": "https://en.wikipedia.org/wiki/Saag"
+    "en": "https://en.wikipedia.org/wiki/Saag",
+    "vi": "https://vi.wikipedia.org/wiki/Saag"
    }
   },
   {
