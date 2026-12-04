@@ -500,6 +500,18 @@
   "rice": false,
   "streetfood": true
  },
+ "fr-gougere-q655973": {
+  "spicy": false,
+  "vegetarian": true,
+  "soup": false,
+  "noodles": false,
+  "seafood": false,
+  "pork": false,
+  "beef": false,
+  "breakfast": false,
+  "rice": false,
+  "streetfood": false
+ },
  "fr-gratin-dauphinois-q1647122": {
   "spicy": false,
   "soup": false,
@@ -508,6 +520,18 @@
   "seafood": false,
   "pork": false,
   "beef": false,
+  "breakfast": false,
+  "rice": false,
+  "streetfood": false
+ },
+ "fr-hachis-parmentier-q2838339": {
+  "spicy": false,
+  "vegetarian": false,
+  "soup": false,
+  "noodles": false,
+  "seafood": false,
+  "pork": false,
+  "beef": true,
   "breakfast": false,
   "rice": false,
   "streetfood": false
@@ -603,6 +627,18 @@
   "noodles": false,
   "seafood": false,
   "pork": false,
+  "beef": false,
+  "breakfast": false,
+  "rice": false,
+  "streetfood": false
+ },
+ "fr-tartiflette-q1759775": {
+  "spicy": false,
+  "vegetarian": false,
+  "soup": false,
+  "noodles": false,
+  "seafood": false,
+  "pork": true,
   "beef": false,
   "breakfast": false,
   "rice": false,

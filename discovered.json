@@ -4350,5 +4350,53 @@
    "vi": "Bún gạo trong nước dùng cá sữa béo ngậy cùng cá tươi thái lát."
   },
   "addedAt": "2026-11-28"
+ },
+ {
+  "id": "fr-tartiflette-q1759775",
+  "qid": "Q1759775",
+  "country": "FR",
+  "emoji": "🧀",
+  "localName": "Tartiflette",
+  "name": {
+   "en": "Tartiflette",
+   "vi": "Bánh khoai tây phô mai"
+  },
+  "blurb": {
+   "en": "Comforting potato gratin baked with Reblochon cheese and pork lardons.",
+   "vi": "Món khoai tây đút lò béo ngậy với phô mai chảy và thịt xông khói."
+  },
+  "addedAt": "2026-12-04"
+ },
+ {
+  "id": "fr-hachis-parmentier-q2838339",
+  "qid": "Q2838339",
+  "country": "FR",
+  "emoji": "🥔",
+  "localName": "Hachis Parmentier",
+  "name": {
+   "en": "Hachis Parmentier",
+   "vi": "Khoai tây nghiền đút lò thịt bò"
+  },
+  "blurb": {
+   "en": "Layered minced beef topped with buttery mashed potatoes and baked.",
+   "vi": "Thịt bò băm phủ lớp khoai tây nghiền béo ngậy đem đút lò."
+  },
+  "addedAt": "2026-12-04"
+ },
+ {
+  "id": "fr-gougere-q655973",
+  "qid": "Q655973",
+  "country": "FR",
+  "emoji": "🧀",
+  "localName": "Gougère",
+  "name": {
+   "en": "Gougere",
+   "vi": "Bánh su phô mai"
+  },
+  "blurb": {
+   "en": "Savory baked choux pastry puffs mixed with rich Gruyere cheese.",
+   "vi": "Bánh su mặn thơm mùi phô mai Gruyere nướng vàng giòn."
+  },
+  "addedAt": "2026-12-04"
  }
 ]
