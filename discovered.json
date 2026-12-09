@@ -4398,5 +4398,37 @@
    "vi": "Bánh su mặn thơm mùi phô mai Gruyere nướng vàng giòn."
   },
   "addedAt": "2026-12-04"
+ },
+ {
+  "id": "kr-kimchi-fried-rice-q712554",
+  "qid": "Q712554",
+  "country": "KR",
+  "emoji": "🍚",
+  "localName": "김치볶음밥",
+  "name": {
+   "en": "Kimchi fried rice",
+   "vi": "Cơm chiên kim chi"
+  },
+  "blurb": {
+   "en": "Savory fried rice stir-fried with tangy kimchi and gochujang.",
+   "vi": "Cơm chiên đậm đà xào cùng kim chi chua cay và tương ớt."
+  },
+  "addedAt": "2026-12-09"
+ },
+ {
+  "id": "it-spaghetti-with-garlic-and-oil-q1419233",
+  "qid": "Q1419233",
+  "country": "IT",
+  "emoji": "🍝",
+  "localName": "Spaghetti aglio e olio",
+  "name": {
+   "en": "Spaghetti with Garlic and Oil",
+   "vi": "Mì Ý tỏi ớt"
+  },
+  "blurb": {
+   "en": "Simple yet flavorful Italian pasta tossed in garlic, olive oil, and chili flakes.",
+   "vi": "Mì Ý thơm ngon đơn giản trộn với tỏi, dầu ô-liu và ớt khô."
+  },
+  "addedAt": "2026-12-09"
  }
 ]

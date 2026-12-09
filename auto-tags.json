@@ -1424,6 +1424,18 @@
   "rice": false,
   "streetfood": false
  },
+ "it-spaghetti-with-garlic-and-oil-q1419233": {
+  "spicy": true,
+  "vegetarian": true,
+  "soup": false,
+  "noodles": true,
+  "seafood": false,
+  "pork": false,
+  "beef": false,
+  "breakfast": false,
+  "rice": false,
+  "streetfood": false
+ },
  "it-tiramisu-q131582": {
   "spicy": false,
   "soup": false,
@@ -2115,6 +2127,18 @@
   "noodles": false,
   "seafood": true,
   "pork": true,
+  "beef": false,
+  "breakfast": false,
+  "rice": true,
+  "streetfood": true
+ },
+ "kr-kimchi-fried-rice-q712554": {
+  "spicy": true,
+  "vegetarian": false,
+  "soup": false,
+  "noodles": false,
+  "seafood": false,
+  "pork": false,
   "beef": false,
   "breakfast": false,
   "rice": true,
