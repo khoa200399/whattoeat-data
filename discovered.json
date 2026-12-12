@@ -4430,5 +4430,21 @@
    "vi": "Mì Ý thơm ngon đơn giản trộn với tỏi, dầu ô-liu và ớt khô."
   },
   "addedAt": "2026-12-09"
+ },
+ {
+  "id": "sg-fried-noodles-q106256810",
+  "qid": "Q106256810",
+  "country": "SG",
+  "emoji": "🍛",
+  "localName": "Mee Goreng",
+  "name": {
+   "en": "Fried noodles",
+   "vi": "Mì xào Mee Goreng"
+  },
+  "blurb": {
+   "en": "Wok-fried yellow noodles tossed with spices, potatoes, and egg.",
+   "vi": "Mì vàng xào chảo với gia vị đậm đà, khoai tây và trứng."
+  },
+  "addedAt": "2026-12-12"
  }
 ]

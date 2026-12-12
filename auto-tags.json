@@ -2873,6 +2873,18 @@
   "rice": false,
   "streetfood": true
  },
+ "sg-fried-noodles-q106256810": {
+  "spicy": true,
+  "vegetarian": false,
+  "soup": false,
+  "noodles": true,
+  "seafood": false,
+  "pork": false,
+  "beef": false,
+  "breakfast": false,
+  "rice": false,
+  "streetfood": true
+ },
  "sg-hokkienmee": {
   "noodles": true,
   "seafood": true,
