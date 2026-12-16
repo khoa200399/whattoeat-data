@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-12T08:41:17+00:00",
+ "generatedAt": "2026-12-16T23:23:42+00:00",
  "source": "Curated list and Gemini suggestions checked against Wikidata (CC0). Images from Wikimedia Commons, see each image page for its license.",
  "countries": [
   {
@@ -4589,7 +4589,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:Corn_dog_001.jpg"
    },
    "wiki": {
-    "en": "https://en.wikipedia.org/wiki/Corn_dog"
+    "en": "https://en.wikipedia.org/wiki/Corn_dog",
+    "vi": "https://vi.wikipedia.org/wiki/X%C3%BAc_x%C3%ADch_b%E1%BB%99t_b%E1%BA%AFp"
    }
   },
   {
