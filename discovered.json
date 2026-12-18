@@ -4446,5 +4446,21 @@
    "vi": "Mì vàng xào chảo với gia vị đậm đà, khoai tây và trứng."
   },
   "addedAt": "2026-12-12"
+ },
+ {
+  "id": "sg-murtabak-q1587123",
+  "qid": "Q1587123",
+  "country": "SG",
+  "emoji": "🫓",
+  "localName": "مرتبق",
+  "name": {
+   "en": "Murtabak",
+   "vi": "Bánh mạ-ta-bắc"
+  },
+  "blurb": {
+   "en": "Pan-fried stuffed flatbread with spiced meat and onions.",
+   "vi": "Bánh dẹt áp chảo nhân thịt tẩm gia vị và hành tây."
+  },
+  "addedAt": "2026-12-18"
  }
 ]

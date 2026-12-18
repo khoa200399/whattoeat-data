@@ -2972,6 +2972,18 @@
   "rice": false,
   "streetfood": true
  },
+ "sg-murtabak-q1587123": {
+  "spicy": true,
+  "vegetarian": false,
+  "soup": false,
+  "noodles": false,
+  "seafood": false,
+  "pork": false,
+  "beef": true,
+  "breakfast": false,
+  "rice": false,
+  "streetfood": true
+ },
  "sg-nasilemak": {
   "noodles": false,
   "seafood": false,
