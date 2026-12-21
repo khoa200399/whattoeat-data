@@ -4100,6 +4100,18 @@
   "rice": false,
   "streetfood": true
  },
+ "vn-mini-round-rice-pancakes-q10742199": {
+  "spicy": false,
+  "vegetarian": false,
+  "soup": false,
+  "noodles": false,
+  "seafood": false,
+  "pork": false,
+  "beef": false,
+  "breakfast": true,
+  "rice": false,
+  "streetfood": true
+ },
  "vn-miquang": {
   "noodles": true,
   "seafood": true,
