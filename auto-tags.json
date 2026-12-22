@@ -3167,6 +3167,18 @@
   "rice": false,
   "streetfood": false
  },
+ "th-coconut-rice-pancakes-q17061549": {
+  "spicy": false,
+  "vegetarian": false,
+  "soup": false,
+  "noodles": false,
+  "seafood": false,
+  "pork": false,
+  "beef": false,
+  "breakfast": false,
+  "rice": false,
+  "streetfood": true
+ },
  "th-crispy-sweet-noodles-q6827067": {
   "spicy": false,
   "vegetarian": false,

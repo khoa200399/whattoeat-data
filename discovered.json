@@ -4478,5 +4478,21 @@
    "vi": "Bánh căn gạo nướng trong khuôn đất nhỏ cùng trứng cút béo ngậy."
   },
   "addedAt": "2026-12-21"
+ },
+ {
+  "id": "th-coconut-rice-pancakes-q17061549",
+  "qid": "Q17061549",
+  "country": "TH",
+  "emoji": "🥞",
+  "localName": "ขนมครก",
+  "name": {
+   "en": "Coconut rice pancakes",
+   "vi": "Bánh khọt dừa Thái"
+  },
+  "blurb": {
+   "en": "Crispy bite-sized coconut pancakes cooked on a hot molded skillet.",
+   "vi": "Bánh pancake cốt dừa nhỏ giòn rụm được nướng trên chảo gang nóng."
+  },
+  "addedAt": "2026-12-22"
  }
 ]
