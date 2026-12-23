@@ -4494,5 +4494,21 @@
    "vi": "Bánh pancake cốt dừa nhỏ giòn rụm được nướng trên chảo gang nóng."
   },
   "addedAt": "2026-12-22"
+ },
+ {
+  "id": "mx-drowned-sandwich-q7827283",
+  "qid": "Q7827283",
+  "country": "MX",
+  "emoji": "🥖",
+  "localName": "Torta ahogada",
+  "name": {
+   "en": "Drowned Sandwich",
+   "vi": "Bánh mì nhúng cay"
+  },
+  "blurb": {
+   "en": "Crispy sourdough baguette filled with pork and drowned in spicy chili salsa.",
+   "vi": "Bánh mì giòn nhân thịt heo ngập trong sốt ớt cay nồng đặc trưng."
+  },
+  "addedAt": "2026-12-23"
  }
 ]

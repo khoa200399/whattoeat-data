@@ -2519,6 +2519,18 @@
   "rice": false,
   "streetfood": false
  },
+ "mx-drowned-sandwich-q7827283": {
+  "spicy": true,
+  "vegetarian": false,
+  "soup": false,
+  "noodles": false,
+  "seafood": false,
+  "pork": true,
+  "beef": false,
+  "breakfast": false,
+  "rice": false,
+  "streetfood": true
+ },
  "mx-enchiladas": {
   "noodles": false,
   "seafood": false,
