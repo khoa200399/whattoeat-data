@@ -3077,6 +3077,18 @@
   "rice": false,
   "streetfood": true
  },
+ "sg-roti-john-q7370537": {
+  "spicy": true,
+  "vegetarian": false,
+  "soup": false,
+  "noodles": false,
+  "seafood": false,
+  "pork": false,
+  "beef": false,
+  "breakfast": false,
+  "rice": false,
+  "streetfood": true
+ },
  "sg-rotiprata": {
   "noodles": false,
   "seafood": false,

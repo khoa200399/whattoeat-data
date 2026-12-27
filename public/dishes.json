@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-23T21:53:35+00:00",
+ "generatedAt": "2026-12-27T21:48:25+00:00",
  "source": "Curated list and Gemini suggestions checked against Wikidata (CC0). Images from Wikimedia Commons, see each image page for its license.",
  "countries": [
   {
@@ -1229,8 +1229,8 @@
    },
    "curated": true,
    "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Phat_thai_-_Chiang_Mai_-_2017-07-08_%28002%29.jpg?width=800",
-    "page": "https://commons.wikimedia.org/wiki/File:Phat_thai_-_Chiang_Mai_-_2017-07-08_%28002%29.jpg"
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Phat_Thai_kung_Chang_Khien_street_stall.jpg?width=800",
+    "page": "https://commons.wikimedia.org/wiki/File:Phat_Thai_kung_Chang_Khien_street_stall.jpg"
    },
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Pad_thai",
@@ -2910,8 +2910,8 @@
    },
    "curated": true,
    "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chicken_curry_served_in_an_Indonesian_restaurant%3B_February_2010.jpg?width=800",
-    "page": "https://commons.wikimedia.org/wiki/File:Chicken_curry_served_in_an_Indonesian_restaurant%3B_February_2010.jpg"
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Katong_laksa.jpg?width=800",
+    "page": "https://commons.wikimedia.org/wiki/File:Katong_laksa.jpg"
    },
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Laksa",
@@ -4125,8 +4125,8 @@
    ],
    "curated": false,
    "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hot_%26_Sour_Soup_in_Clovis_Ca.jpg?width=800",
-    "page": "https://commons.wikimedia.org/wiki/File:Hot_%26_Sour_Soup_in_Clovis_Ca.jpg"
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hot-and-Sour-Soup-Bowl.jpg?width=800",
+    "page": "https://commons.wikimedia.org/wiki/File:Hot-and-Sour-Soup-Bowl.jpg"
    },
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Hot_and_sour_soup"
@@ -4483,8 +4483,8 @@
    ],
    "curated": false,
    "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BLT_sandwich_with_pommes_frites.jpg?width=800",
-    "page": "https://commons.wikimedia.org/wiki/File:BLT_sandwich_with_pommes_frites.jpg"
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bacon%2C_lettuce%2C_tomato%2C_and_avocado.jpg?width=800",
+    "page": "https://commons.wikimedia.org/wiki/File:Bacon%2C_lettuce%2C_tomato%2C_and_avocado.jpg"
    },
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/BLT"
@@ -5943,8 +5943,8 @@
    ],
    "curated": false,
    "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Korean_food-Jokbal-01.jpg?width=800",
-    "page": "https://commons.wikimedia.org/wiki/File:Korean_food-Jokbal-01.jpg"
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jokbal_2.jpg?width=800",
+    "page": "https://commons.wikimedia.org/wiki/File:Jokbal_2.jpg"
    },
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Jokbal"
@@ -8080,8 +8080,8 @@
    ],
    "curated": false,
    "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%E9%85%BF%E8%B1%86%E8%85%90_2.jpg?width=800",
-    "page": "https://commons.wikimedia.org/wiki/File:%E9%85%BF%E8%B1%86%E8%85%90_2.jpg"
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hakka_yong_tau_foo_with_noodles.jpg?width=800",
+    "page": "https://commons.wikimedia.org/wiki/File:Hakka_yong_tau_foo_with_noodles.jpg"
    },
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Yong_tau_foo"
@@ -10319,8 +10319,8 @@
    ],
    "curated": false,
    "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Xiangyang_beef_noodles_at_Shibao_Street%2C_Hangtianqiao%2C_Beijing_%2820210423173710%29.jpg?width=800",
-    "page": "https://commons.wikimedia.org/wiki/File:Xiangyang_beef_noodles_at_Shibao_Street%2C_Hangtianqiao%2C_Beijing_%2820210423173710%29.jpg"
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kuaitiao_nuea_pueay.JPG?width=800",
+    "page": "https://commons.wikimedia.org/wiki/File:Kuaitiao_nuea_pueay.JPG"
    },
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Beef_noodle_soup",
@@ -10845,6 +10845,33 @@
    },
    "wiki": {
     "en": "https://en.wikipedia.org/wiki/Torta_ahogada"
+   }
+  },
+  {
+   "id": "sg-roti-john-q7370537",
+   "qid": "Q7370537",
+   "country": "SG",
+   "emoji": "🥪",
+   "localName": "Roti John",
+   "name": {
+    "en": "Roti John",
+    "vi": "Bánh mì trứng kẹp thịt John"
+   },
+   "blurb": {
+    "en": "Spiced minced meat and egg omelette sandwich on toasted baguette.",
+    "vi": "Bánh mì kẹp trứng và thịt bằm nướng áp chảo."
+   },
+   "tags": [
+    "spicy",
+    "streetfood"
+   ],
+   "curated": false,
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Roti_John_-_served.jpg?width=800",
+    "page": "https://commons.wikimedia.org/wiki/File:Roti_John_-_served.jpg"
+   },
+   "wiki": {
+    "en": "https://en.wikipedia.org/wiki/Roti_john"
    }
   }
  ]

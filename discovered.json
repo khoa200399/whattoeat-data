@@ -4510,5 +4510,21 @@
    "vi": "Bánh mì giòn nhân thịt heo ngập trong sốt ớt cay nồng đặc trưng."
   },
   "addedAt": "2026-12-23"
+ },
+ {
+  "id": "sg-roti-john-q7370537",
+  "qid": "Q7370537",
+  "country": "SG",
+  "emoji": "🥪",
+  "localName": "Roti John",
+  "name": {
+   "en": "Roti John",
+   "vi": "Bánh mì trứng kẹp thịt John"
+  },
+  "blurb": {
+   "en": "Spiced minced meat and egg omelette sandwich on toasted baguette.",
+   "vi": "Bánh mì kẹp trứng và thịt bằm nướng áp chảo."
+  },
+  "addedAt": "2026-12-27"
  }
 ]
