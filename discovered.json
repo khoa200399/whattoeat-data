@@ -4526,5 +4526,21 @@
    "vi": "Bánh mì kẹp trứng và thịt bằm nướng áp chảo."
   },
   "addedAt": "2026-12-27"
+ },
+ {
+  "id": "th-pinch-gold-egg-dessert-q15223114",
+  "qid": "Q15223114",
+  "country": "TH",
+  "emoji": "🧁",
+  "localName": "ทองหยิบ",
+  "name": {
+   "en": "Pinch gold egg dessert",
+   "vi": "Bánh trứng vàng hoa sen"
+  },
+  "blurb": {
+   "en": "Traditional auspicious Thai sweet made from egg yolks and sugar.",
+   "vi": "Món bánh ngọt truyền thống làm từ lòng đỏ trứng và đường."
+  },
+  "addedAt": "2026-12-29"
  }
 ]

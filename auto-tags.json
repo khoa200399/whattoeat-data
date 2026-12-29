@@ -3338,6 +3338,18 @@
   "rice": false,
   "streetfood": true
  },
+ "th-pinch-gold-egg-dessert-q15223114": {
+  "spicy": false,
+  "vegetarian": true,
+  "soup": false,
+  "noodles": false,
+  "seafood": false,
+  "pork": false,
+  "beef": false,
+  "breakfast": false,
+  "rice": false,
+  "streetfood": false
+ },
  "th-shrimp-paste-fried-rice-q30681252": {
   "spicy": false,
   "vegetarian": false,
